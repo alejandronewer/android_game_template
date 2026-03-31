@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://c7vp51v1hi172"]
+
+[ext_resource type="Script" uid="uid://6hnm6pth8nnf" path="res://scenes/splash/splash.gd" id="1_gxbct"]
+[ext_resource type="Texture2D" uid="uid://d0viul66b6so4" path="res://assets/branding/splash_background.png" id="2_6nhwp"]
+
+[node name="Splash" type="Control" unique_id=1577298576]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gxbct")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=87796452]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.20490448, 0.22595702, 0.25033382, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1095689916]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1716953117]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer" unique_id=801704393]
+layout_mode = 2
+texture = ExtResource("2_6nhwp")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=796619428]
+
+[node name="Timer" type="Timer" parent="." unique_id=477103234]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

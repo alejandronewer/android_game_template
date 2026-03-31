@@ -1,0 +1,36 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="baseball"
+run/main_scene="uid://cvw24pd5uvp5n"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+EventBus="*uid://cwxikiirvp3jj"
+AppState="*uid://dt2q7ccugg0le"
+SaveManager="*uid://cno7hdfw1uhao"
+CloudSaveManager="*uid://c6rfyoix4nmgb"
+PlayGamesManager="*uid://bij452m5t3fdv"
+BillingManager="*uid://c7ljmj7w6dnmx"
+AchievementManager="*uid://dr352j6hctfs5"
+AdsManager="*uid://dbt5nlj1266af"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"

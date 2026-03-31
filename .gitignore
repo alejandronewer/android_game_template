@@ -1,0 +1,84 @@
+# =========================
+# Godot 4+
+# =========================
+.godot/
+
+# Archivos Temporales / Swaps de Editor o SO
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Exports / Builds Generados
+# =========================
+/exports/
+/build/
+/dist/
+/bin/
+
+# APK / AAB / Paquetes generados
+*.apk
+*.aab
+*.apks
+*.zip
+
+# Firmas / Logs de compilación
+*.keystore
+*.jks
+*.log
+
+# =========================
+# Android
+# =========================
+# /android/
+android/build/
+android/.gradle/
+android/local.properties
+android/gradle-app.setting
+android/**/build/
+android/**/.cxx/
+android/captures/
+
+# Gradle general
+.gradle/
+
+# =========================
+# IDEs / Editores
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Python / Utilidades auxiliares
+# Por si uso scripts de apoyo
+# =========================
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# =========================
+# Node / Herramientas web auxiliares
+# Por si agrego tooling
+# =========================
+node_modules/
+
+# =========================
+# Archivos Sensibles / Locales
+# =========================
+.env
+.env.*
+*.local
+
+# =========================
+# Backups / Copias Accidentales
+# =========================
+*.bak
+*.old
+*.orig
